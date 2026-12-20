@@ -1,67 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="492" viewBox="0 0 940 492" role="img" aria-label="Daniil Zhivilov: Full-Stack &amp; AI Developer, Pavlodar, KZ">
-<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}.a{font-size:11px}</style>
-<rect x="0.5" y="0.5" width="939" height="491" rx="12" fill="#07080a" stroke="#1c1f24"/>
-<path d="M0.5 40V12.5A12 12 0 0 1 12.5 0.5H927.5A12 12 0 0 1 939.5 12.5V40Z" fill="#0e1013"/>
-<line x1="0" y1="40.5" x2="940" y2="40.5" stroke="#1c1f24"/>
-<circle cx="22" cy="20.5" r="6" fill="#ff5f57"/>
-<circle cx="42" cy="20.5" r="6" fill="#febc2e"/>
-<circle cx="62" cy="20.5" r="6" fill="#28c840"/>
-<text x="470.0" y="25" text-anchor="middle" fill="#60656f" font-size="12">daniil@pavlodar: ~ — neofetch</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="566" viewBox="0 0 1056 566" role="img" aria-label="Daniil Zhivilov: Full-Stack &amp; AI Developer, Pavlodar, KZ">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:18px}.a{font-size:13px}</style>
+<rect x="0.5" y="0.5" width="1055" height="565" rx="14" fill="#07080a" stroke="#1c1f24"/>
+<path d="M0.5 40V14.5A14 14 0 0 1 14.5 0.5H1041.5A14 14 0 0 1 1055.5 14.5V40Z" fill="#0e1013"/>
+<line x1="0" y1="40.5" x2="1056" y2="40.5" stroke="#1c1f24"/>
+<circle cx="24" cy="20.5" r="6.5" fill="#ff5f57"/>
+<circle cx="46" cy="20.5" r="6.5" fill="#febc2e"/>
+<circle cx="68" cy="20.5" r="6.5" fill="#28c840"/>
+<text x="528.0" y="25.0" text-anchor="middle" fill="#60656f" font-size="14">daniil@pavlodar: ~ — neofetch</text>
 <g fill="#c6ff3a">
-<text class="a" x="28" y="79.0" xml:space="preserve" textLength="165.0" lengthAdjust="spacingAndGlyphs">                        .</text>
-<text class="a" x="28" y="92.2" xml:space="preserve" textLength="204.6" lengthAdjust="spacingAndGlyphs">                 ,itt1;;::::;:,</text>
-<text class="a" x="28" y="105.4" xml:space="preserve" textLength="224.4" lengthAdjust="spacingAndGlyphs">              ,i1i,.           .,.</text>
-<text class="a" x="28" y="118.6" xml:space="preserve" textLength="237.6" lengthAdjust="spacingAndGlyphs">            .iii1tfCCGGGCCCLCCGCfi:.</text>
-<text class="a" x="28" y="131.8" xml:space="preserve" textLength="244.2" lengthAdjust="spacingAndGlyphs">           ;11LGCCLLLLLffLLCCLCG080f:</text>
-<text class="a" x="28" y="145.0" xml:space="preserve" textLength="250.8" lengthAdjust="spacingAndGlyphs">          ::1fftfLLCCCGCCCCCCLLCCLCCL;</text>
-<text class="a" x="28" y="158.2" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">         , tLt11tLCCGGGG00G008@@@@@8001</text>
-<text class="a" x="28" y="171.4" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">        , ;t,...   .:1LGCCGGL1;,,,:::L0;</text>
-<text class="a" x="28" y="184.6" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">       .: t;;Cfii;:::;1t1111i:,..,;t1,fL.</text>
-<text class="a" x="28" y="197.8" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         .Ltf;:1fti,.,:1fLt:,.,iLLtifGC0,</text>
-<text class="a" x="28" y="211.0" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         :Cf1;,.,  . :;C@@G1. . .i:::t8@.</text>
-<text class="a" x="28" y="224.2" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">       ;.1G088Ctii1tLtfG8@@8Cfi;:;10@8@0</text>
-<text class="a" x="28" y="237.4" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">      :iC1L8808@@888fL8@@@@@@8@@@@@@@@@0f;</text>
-<text class="a" x="28" y="250.6" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">      .1L;fCCG0088GtL01tGGGtGCL88@@@8@@@f.</text>
-<text class="a" x="28" y="263.8" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">     .,f:,fLCG0G0GCLt, .:;;.:GLC008@@@@L1</text>
-<text class="a" x="28" y="277.0" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">     ,tLGLiffLCLCG00CttfLtC80@@00G00@@@C.,</text>
-<text class="a" x="28" y="290.2" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">      ,iCf;tfftttfffLft1111fLGG880CG00@t</text>
-<text class="a" x="28" y="303.4" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">       :tf1i1itf1;,::::::::i1i,,tCLLf0t</text>
-<text class="a" x="28" y="316.6" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">        :tf;iitt1tff1i:;;:;itL011CCftL:</text>
-<text class="a" x="28" y="329.8" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">        .,ii;ii1tttttt1;::;itfCGfLGtL1:</text>
-<text class="a" x="28" y="343.0" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">          ;i;:;1fffLfLCLC080CCCLGCtL0:.</text>
-<text class="a" x="28" y="356.2" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         .;;;:,,,itfttt1tffL08Gt;i1GC. .,</text>
-<text class="a" x="28" y="369.4" xml:space="preserve" textLength="290.4" lengthAdjust="spacingAndGlyphs">      . .,;;;;:,. .,:;:;;;;ii:,.,iifi  .iii.</text>
-<text class="a" x="28" y="382.6" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">.:  , , ..,;;:::,,.          .:;;;ii     f; :t:.</text>
-<text class="a" x="28" y="395.8" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">;  ,. ,  ..::::::,:,,.....,:;;;::;:     ,t .1ti,</text>
-<text class="a" x="28" y="409.0" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">. .,  ,. ...:::::,,,,,,,,,,::,,::,      ;: ,ti;:</text>
-<text class="a" x="28" y="422.2" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">  ,.  ,.  ...,::,,,,,....,,,,,,,        i. .;i:,</text>
-<text class="a" x="28" y="435.4" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs"> .,  .., ....  .....,,,,,,...          ,;. .,:;;</text>
-<text class="a" x="28" y="448.6" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs"> ,, ...,  ....                         :;...,,,:</text>
-<text class="a" x="28" y="461.8" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">..,  ..,  ..,....              ..      ::,..,,..</text>
+<text class="a" x="32" y="79.0" xml:space="preserve" textLength="210.6" lengthAdjust="spacingAndGlyphs">                     .,,,,.</text>
+<text class="a" x="32" y="94.6" xml:space="preserve" textLength="249.6" lengthAdjust="spacingAndGlyphs">               .:itfLCG008GCC1:.</text>
+<text class="a" x="32" y="110.2" xml:space="preserve" textLength="265.2" lengthAdjust="spacingAndGlyphs">            .iC88880GG88008088@8L;</text>
+<text class="a" x="32" y="125.8" xml:space="preserve" textLength="280.8" lengthAdjust="spacingAndGlyphs">           ;LGGLLCCCGGGGG0000GG088Ci</text>
+<text class="a" x="32" y="141.4" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">         ,;ttLffLGGGGGCCCGGGGGG0000Gt.</text>
+<text class="a" x="32" y="157.0" xml:space="preserve" textLength="304.2" lengthAdjust="spacingAndGlyphs">        :;i11i1tCGGGGGGCLCLCLLGGCG0CL1,</text>
+<text class="a" x="32" y="172.6" xml:space="preserve" textLength="312.0" lengthAdjust="spacingAndGlyphs">        :;tfLfLCG000880GGCCCGGGGGGGCLLi.</text>
+<text class="a" x="32" y="188.2" xml:space="preserve" textLength="312.0" lengthAdjust="spacingAndGlyphs">      ..:i1;;itttfC08GGG0008@@@@@@8080C;</text>
+<text class="a" x="32" y="203.8" xml:space="preserve" textLength="319.8" lengthAdjust="spacingAndGlyphs">     . ,.  ..     .1fLCGG0800LLiii1tttCC,</text>
+<text class="a" x="32" y="219.4" xml:space="preserve" textLength="319.8" lengthAdjust="spacingAndGlyphs">       ,,1fCGCGCfi, ,:;;itt1i:,. .,:,  ;i</text>
+<text class="a" x="32" y="235.0" xml:space="preserve" textLength="319.8" lengthAdjust="spacingAndGlyphs">   1Gf :i;. ,ifLCL1:  :L0C1:,;iL8@@8@8Lii</text>
+<text class="a" x="32" y="250.6" xml:space="preserve" textLength="319.8" lengthAdjust="spacingAndGlyphs">  iti;.it:,. ,,,:ttf: f@@8GG: ..,;;,,;L@t</text>
+<text class="a" x="32" y="266.2" xml:space="preserve" textLength="335.4" lengthAdjust="spacingAndGlyphs"> .ti.:.;iLGGCffLLG8:.,1G@8GC0fi;iii1ttCGfi,</text>
+<text class="a" x="32" y="281.8" xml:space="preserve" textLength="335.4" lengthAdjust="spacingAndGlyphs"> ,tC ;..iLG88888881 .;1C80CfC@@00GG8@8GfL1.</text>
+<text class="a" x="32" y="297.4" xml:space="preserve" textLength="335.4" lengthAdjust="spacingAndGlyphs"> ,f@t  :i1fLG8@@@f.,,fLG8@8GfC0GG00GGGGft.,</text>
+<text class="a" x="32" y="313.0" xml:space="preserve" textLength="343.2" lengthAdjust="spacingAndGlyphs">  t8G .:;1LCG888i iG1iC@@@CG0fCGG00GCG0L,.:.</text>
+<text class="a" x="32" y="328.6" xml:space="preserve" textLength="335.4" lengthAdjust="spacingAndGlyphs">  :L::,::tLLGL8f  ::  .11f;.1GCCCGGGCG8f ,.</text>
+<text class="a" x="32" y="344.2" xml:space="preserve" textLength="327.6" lengthAdjust="spacingAndGlyphs">   . ,;;;1fLf1GLGfi:;;tLGGCG00GCGGGGGG81 .</text>
+<text class="a" x="32" y="359.8" xml:space="preserve" textLength="312.0" lengthAdjust="spacingAndGlyphs">      :1i11t:1LCffLCGG@CL@@8G88GLLCGCG8,</text>
+<text class="a" x="32" y="375.4" xml:space="preserve" textLength="304.2" lengthAdjust="spacingAndGlyphs">     ..t1ii;;L8t.:,,::,;;:;1ftiLLfCCC81</text>
+<text class="a" x="32" y="391.0" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">       .t;;itLCf,.,:iCLffLt;:1iiLCGG0f</text>
+<text class="a" x="32" y="406.6" xml:space="preserve" textLength="288.6" lengthAdjust="spacingAndGlyphs">        :1;itftLCt1i;::::;ifC88GLGGG1</text>
+<text class="a" x="32" y="422.2" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">        ,;1ii111tLCCLLCGGG00GLfLCLft,,</text>
+<text class="a" x="32" y="437.8" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">        ,:;1ti;ii1ttCCG8@@00CCCLftft;,</text>
+<text class="a" x="32" y="453.4" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">        ,;;:;11i;;i1ff1tLCGGCLt1tffi:,</text>
+<text class="a" x="32" y="469.0" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">        .;;;::;i1i111t111tt1ii1tftt::.</text>
+<text class="a" x="32" y="484.6" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">         ;;;;::::;;ii;;;;;:;i11111;,:.</text>
+<text class="a" x="32" y="500.2" xml:space="preserve" textLength="296.4" lengthAdjust="spacingAndGlyphs">         ,:;:::::,::::::;;;;;;ii;:.:,.</text>
+<text class="a" x="32" y="515.8" xml:space="preserve" textLength="288.6" lengthAdjust="spacingAndGlyphs">         .,,:,,,,,,:,,,,,,,,:::,,..,,</text>
+<text class="a" x="32" y="531.4" xml:space="preserve" textLength="288.6" lengthAdjust="spacingAndGlyphs">           ..................... ....</text>
 </g>
-<text x="380" y="138" fill="#8a8f98"><tspan fill="#c6ff3a">❯</tspan> neofetch</text>
-<text x="380" y="170" font-weight="700"><tspan fill="#c6ff3a">daniil</tspan><tspan fill="#edeef0">@</tspan><tspan fill="#c6ff3a">zhivilov</tspan></text>
-<text x="380" y="186" fill="#60656f">───────────────</text>
-<text x="380" y="210"><tspan fill="#c6ff3a" font-weight="700">Name</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="210" fill="#edeef0">Daniil Zhivilov</text>
-<text x="380" y="232"><tspan fill="#c6ff3a" font-weight="700">Role</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="232" fill="#edeef0">Full-Stack &amp; AI Developer</text>
-<text x="380" y="254"><tspan fill="#c6ff3a" font-weight="700">Company</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="254" fill="#edeef0">Co-founder &amp; Co-CEO @ FixyCRM</text>
-<text x="380" y="276"><tspan fill="#c6ff3a" font-weight="700">Location</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="276" fill="#edeef0">Pavlodar, KZ · 52.28°N 76.97°E</text>
-<text x="380" y="298"><tspan fill="#c6ff3a" font-weight="700">Stack</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="298" fill="#edeef0">TypeScript · React · Node.js · Python · Swift</text>
-<text x="380" y="320"><tspan fill="#c6ff3a" font-weight="700">AI</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="320" fill="#edeef0">Claude · Gemini · PyTorch · llama.cpp</text>
-<text x="380" y="342"><tspan fill="#c6ff3a" font-weight="700">Focus</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="342" fill="#edeef0">turning noisy signals into products</text>
-<text x="380" y="364"><tspan fill="#c6ff3a" font-weight="700">Status</tspan><tspan fill="#8a8f98">:</tspan></text>
-<text x="472" y="364" fill="#edeef0">open to products &amp; collabs</text>
-<rect x="380" y="386" width="24" height="14" rx="2" fill="#07080a" stroke="#1c1f24"/>
-<rect x="408" y="386" width="24" height="14" rx="2" fill="#1c1f24" stroke="#1c1f24"/>
-<rect x="436" y="386" width="24" height="14" rx="2" fill="#60656f" stroke="#1c1f24"/>
-<rect x="464" y="386" width="24" height="14" rx="2" fill="#8a8f98" stroke="#1c1f24"/>
-<rect x="492" y="386" width="24" height="14" rx="2" fill="#edeef0" stroke="#1c1f24"/>
-<rect x="520" y="386" width="24" height="14" rx="2" fill="#c6ff3a" stroke="#1c1f24"/>
+<text x="419.2" y="84.0" fill="#8a8f98"><tspan fill="#c6ff3a">❯</tspan> neofetch</text>
+<text x="419.2" y="118.3" font-weight="700"><tspan fill="#c6ff3a">daniil</tspan><tspan fill="#edeef0">@</tspan><tspan fill="#c6ff3a">zhivilov</tspan></text>
+<line x1="419.2" y1="133.7" x2="1024" y2="133.7" stroke="#2a2e35" stroke-dasharray="6 5"/>
+<text x="419.2" y="169.7"><tspan fill="#c6ff3a" font-weight="700">Name</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="169.7" fill="#edeef0"><tspan>Daniil Zhivilov</tspan></text>
+<text x="419.2" y="203.9"><tspan fill="#c6ff3a" font-weight="700">Role</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="203.9" fill="#edeef0"><tspan>Full-Stack &amp; AI Developer</tspan></text>
+<text x="419.2" y="238.2"><tspan fill="#c6ff3a" font-weight="700">Company</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="238.2" fill="#edeef0"><tspan>Co-founder &amp; Co-CEO @ FixyCRM</tspan></text>
+<text x="419.2" y="272.5"><tspan fill="#c6ff3a" font-weight="700">Location</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="272.5" fill="#edeef0"><tspan>Pavlodar, KZ</tspan><tspan fill="#60656f"> · </tspan><tspan>52.28°N 76.97°E</tspan></text>
+<text x="419.2" y="306.7"><tspan fill="#c6ff3a" font-weight="700">Stack</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="306.7" fill="#edeef0" textLength="486.0" lengthAdjust="spacing"><tspan>TypeScript</tspan><tspan fill="#60656f"> · </tspan><tspan>React</tspan><tspan fill="#60656f"> · </tspan><tspan>Node.js</tspan><tspan fill="#60656f"> · </tspan><tspan>Python</tspan><tspan fill="#60656f"> · </tspan><tspan>Swift</tspan></text>
+<text x="419.2" y="341.0"><tspan fill="#c6ff3a" font-weight="700">AI</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="341.0" fill="#edeef0" textLength="399.6" lengthAdjust="spacing"><tspan>Claude</tspan><tspan fill="#60656f"> · </tspan><tspan>Gemini</tspan><tspan fill="#60656f"> · </tspan><tspan>PyTorch</tspan><tspan fill="#60656f"> · </tspan><tspan>llama.cpp</tspan></text>
+<text x="419.2" y="375.3"><tspan fill="#c6ff3a" font-weight="700">Projects</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="375.3" fill="#edeef0" textLength="334.8" lengthAdjust="spacing"><tspan>FixyCRM</tspan><tspan fill="#60656f"> · </tspan><tspan>Qala Pulse</tspan><tspan fill="#60656f"> · </tspan><tspan>AI Tutor</tspan></text>
+<text x="538.0" y="409.5" fill="#edeef0"><tspan>ScreenShelf</tspan><tspan fill="#60656f"> · </tspan><tspan>OneTap</tspan></text>
+<text x="419.2" y="443.8"><tspan fill="#c6ff3a" font-weight="700">Focus</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="443.8" fill="#edeef0" textLength="378.0" lengthAdjust="spacing"><tspan>turning noisy signals into products</tspan></text>
+<text x="419.2" y="478.1"><tspan fill="#c6ff3a" font-weight="700">Status</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="538.0" y="478.1" fill="#edeef0"><tspan>open to products &amp; collabs</tspan></text>
+<rect x="419.2" y="515.8" width="68.6" height="16" rx="3" fill="#07080a" stroke="#1c1f24"/>
+<rect x="495.8" y="515.8" width="68.6" height="16" rx="3" fill="#1c1f24" stroke="#1c1f24"/>
+<rect x="572.4" y="515.8" width="68.6" height="16" rx="3" fill="#60656f" stroke="#1c1f24"/>
+<rect x="649.0" y="515.8" width="68.6" height="16" rx="3" fill="#8a8f98" stroke="#1c1f24"/>
+<rect x="725.6" y="515.8" width="68.6" height="16" rx="3" fill="#edeef0" stroke="#1c1f24"/>
+<rect x="802.2" y="515.8" width="68.6" height="16" rx="3" fill="#28c840" stroke="#1c1f24"/>
+<rect x="878.8" y="515.8" width="68.6" height="16" rx="3" fill="#febc2e" stroke="#1c1f24"/>
+<rect x="955.4" y="515.8" width="68.6" height="16" rx="3" fill="#c6ff3a" stroke="#1c1f24"/>
 </svg>
