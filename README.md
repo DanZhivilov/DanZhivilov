@@ -11,7 +11,7 @@ Cities and businesses drown in signals: leads, requests, taps, questions. I buil
 ### Selected work
 
 - **[FixyCRM](https://fixycrm.app)**: CRM for independent auto repair shops, with bookings, work orders, an AI manager and a Telegram bot per shop. I'm co-founder and co-CEO.
-- **[Qala Pulse](https://github.com/DanZhivilov/qala-pulse)**: AI platform for the Pavlodar city administration. It routes resident requests to the right department and tracks them on a city map.
+- **[Qala Pulse](https://github.com/DanZhivilov/qala-pulse)**: AI platform for the Pavlodar city administration. It routes resident requests to the right department and tracks them on a city map (hackathon, team — backend).
 - **[AI Tutor](https://github.com/DanZhivilov/ai-tutor-qwen)**: offline tutor built on a fine-tuned Qwen3.5-0.8B. It explains the student's mistake with hints, never gives the answer, and runs on a CPU.
 - **[ScreenShelf](https://github.com/DanZhivilov/ScreenShelf)**: macOS menu-bar app that names screenshots with on-device OCR and keeps them on a floating Liquid Glass shelf.
 - **[OneTap](https://github.com/DanZhivilov/onetap-website)**: NFC cards that send customers straight to a business's 2GIS reviews with one tap. I built the website.

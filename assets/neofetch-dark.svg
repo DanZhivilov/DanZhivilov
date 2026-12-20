@@ -1,66 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Daniil Zhivilov — Full-Stack &amp; AI Developer, Pavlodar, KZ">
-<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
-<rect x="0.5" y="0.5" width="899" height="359" rx="12" fill="#07080a" stroke="#1c1f24"/>
-<path d="M0.5 40V12.5A12 12 0 0 1 12.5 0.5H887.5A12 12 0 0 1 899.5 12.5V40Z" fill="#0e1013"/>
-<line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#1c1f24"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="492" viewBox="0 0 940 492" role="img" aria-label="Daniil Zhivilov: Full-Stack &amp; AI Developer, Pavlodar, KZ">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}.a{font-size:11px}</style>
+<rect x="0.5" y="0.5" width="939" height="491" rx="12" fill="#07080a" stroke="#1c1f24"/>
+<path d="M0.5 40V12.5A12 12 0 0 1 12.5 0.5H927.5A12 12 0 0 1 939.5 12.5V40Z" fill="#0e1013"/>
+<line x1="0" y1="40.5" x2="940" y2="40.5" stroke="#1c1f24"/>
 <circle cx="22" cy="20.5" r="6" fill="#ff5f57"/>
 <circle cx="42" cy="20.5" r="6" fill="#febc2e"/>
 <circle cx="62" cy="20.5" r="6" fill="#28c840"/>
-<text x="450.0" y="25" text-anchor="middle" fill="#60656f" font-size="12">daniil@pavlodar: ~ — neofetch</text>
-<text x="32" y="74" fill="#8a8f98"><tspan fill="#c6ff3a">❯</tspan> neofetch</text>
-<rect x="32" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="49" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="66" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="83" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="134" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="151" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="168" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="185" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="202" y="104" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="32" y="121" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="100" y="121" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="185" y="121" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="32" y="138" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="100" y="138" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="168" y="138" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="32" y="155" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="100" y="155" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="151" y="155" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="32" y="172" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="100" y="172" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="134" y="172" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="32" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="49" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="66" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="83" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="134" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="151" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="168" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="185" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<rect x="202" y="189" width="15" height="15" rx="2" fill="#c6ff3a"/>
-<text x="32" y="234" fill="#60656f" font-size="12">signal → product</text>
-<text x="270" y="104" font-weight="700"><tspan fill="#c6ff3a">daniil</tspan><tspan fill="#edeef0">@</tspan><tspan fill="#c6ff3a">zhivilov</tspan></text>
-<text x="270" y="120" fill="#60656f">───────────────</text>
-<text x="270" y="144" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Name</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="144" fill="#edeef0">Daniil Zhivilov</text>
-<text x="270" y="166" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Role</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="166" fill="#edeef0">Full-Stack &amp; AI Developer</text>
-<text x="270" y="188" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Company</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="188" fill="#edeef0">Co-founder &amp; Co-CEO @ FixyCRM</text>
-<text x="270" y="210" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Location</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="210" fill="#edeef0">Pavlodar, KZ · 52.28°N 76.97°E</text>
-<text x="270" y="232" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Stack</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="232" fill="#edeef0">TypeScript · React · Node.js · Python · Swift</text>
-<text x="270" y="254" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">AI</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="254" fill="#edeef0">Claude · Gemini · PyTorch · llama.cpp</text>
-<text x="270" y="276" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Focus</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="276" fill="#edeef0">turning noisy signals into products</text>
-<text x="270" y="298" xml:space="preserve"><tspan fill="#c6ff3a" font-weight="700">Status</tspan><tspan fill="#8a8f98">: </tspan></text>
-<text x="362" y="298" fill="#edeef0">open to products &amp; collabs</text>
-<rect x="270" y="318" width="24" height="14" rx="2" fill="#07080a" stroke="#1c1f24"/>
-<rect x="298" y="318" width="24" height="14" rx="2" fill="#1c1f24" stroke="#1c1f24"/>
-<rect x="326" y="318" width="24" height="14" rx="2" fill="#60656f" stroke="#1c1f24"/>
-<rect x="354" y="318" width="24" height="14" rx="2" fill="#8a8f98" stroke="#1c1f24"/>
-<rect x="382" y="318" width="24" height="14" rx="2" fill="#edeef0" stroke="#1c1f24"/>
-<rect x="410" y="318" width="24" height="14" rx="2" fill="#c6ff3a" stroke="#1c1f24"/>
+<text x="470.0" y="25" text-anchor="middle" fill="#60656f" font-size="12">daniil@pavlodar: ~ — neofetch</text>
+<g fill="#c6ff3a">
+<text class="a" x="28" y="79.0" xml:space="preserve" textLength="165.0" lengthAdjust="spacingAndGlyphs">                        .</text>
+<text class="a" x="28" y="92.2" xml:space="preserve" textLength="204.6" lengthAdjust="spacingAndGlyphs">                 ,itt1;;::::;:,</text>
+<text class="a" x="28" y="105.4" xml:space="preserve" textLength="224.4" lengthAdjust="spacingAndGlyphs">              ,i1i,.           .,.</text>
+<text class="a" x="28" y="118.6" xml:space="preserve" textLength="237.6" lengthAdjust="spacingAndGlyphs">            .iii1tfCCGGGCCCLCCGCfi:.</text>
+<text class="a" x="28" y="131.8" xml:space="preserve" textLength="244.2" lengthAdjust="spacingAndGlyphs">           ;11LGCCLLLLLffLLCCLCG080f:</text>
+<text class="a" x="28" y="145.0" xml:space="preserve" textLength="250.8" lengthAdjust="spacingAndGlyphs">          ::1fftfLLCCCGCCCCCCLLCCLCCL;</text>
+<text class="a" x="28" y="158.2" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">         , tLt11tLCCGGGG00G008@@@@@8001</text>
+<text class="a" x="28" y="171.4" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">        , ;t,...   .:1LGCCGGL1;,,,:::L0;</text>
+<text class="a" x="28" y="184.6" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">       .: t;;Cfii;:::;1t1111i:,..,;t1,fL.</text>
+<text class="a" x="28" y="197.8" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         .Ltf;:1fti,.,:1fLt:,.,iLLtifGC0,</text>
+<text class="a" x="28" y="211.0" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         :Cf1;,.,  . :;C@@G1. . .i:::t8@.</text>
+<text class="a" x="28" y="224.2" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">       ;.1G088Ctii1tLtfG8@@8Cfi;:;10@8@0</text>
+<text class="a" x="28" y="237.4" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">      :iC1L8808@@888fL8@@@@@@8@@@@@@@@@0f;</text>
+<text class="a" x="28" y="250.6" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">      .1L;fCCG0088GtL01tGGGtGCL88@@@8@@@f.</text>
+<text class="a" x="28" y="263.8" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">     .,f:,fLCG0G0GCLt, .:;;.:GLC008@@@@L1</text>
+<text class="a" x="28" y="277.0" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs">     ,tLGLiffLCLCG00CttfLtC80@@00G00@@@C.,</text>
+<text class="a" x="28" y="290.2" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs">      ,iCf;tfftttfffLft1111fLGG880CG00@t</text>
+<text class="a" x="28" y="303.4" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">       :tf1i1itf1;,::::::::i1i,,tCLLf0t</text>
+<text class="a" x="28" y="316.6" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">        :tf;iitt1tff1i:;;:;itL011CCftL:</text>
+<text class="a" x="28" y="329.8" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">        .,ii;ii1tttttt1;::;itfCGfLGtL1:</text>
+<text class="a" x="28" y="343.0" xml:space="preserve" textLength="257.4" lengthAdjust="spacingAndGlyphs">          ;i;:;1fffLfLCLC080CCCLGCtL0:.</text>
+<text class="a" x="28" y="356.2" xml:space="preserve" textLength="270.6" lengthAdjust="spacingAndGlyphs">         .;;;:,,,itfttt1tffL08Gt;i1GC. .,</text>
+<text class="a" x="28" y="369.4" xml:space="preserve" textLength="290.4" lengthAdjust="spacingAndGlyphs">      . .,;;;;:,. .,:;:;;;;ii:,.,iifi  .iii.</text>
+<text class="a" x="28" y="382.6" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">.:  , , ..,;;:::,,.          .:;;;ii     f; :t:.</text>
+<text class="a" x="28" y="395.8" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">;  ,. ,  ..::::::,:,,.....,:;;;::;:     ,t .1ti,</text>
+<text class="a" x="28" y="409.0" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">. .,  ,. ...:::::,,,,,,,,,,::,,::,      ;: ,ti;:</text>
+<text class="a" x="28" y="422.2" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">  ,.  ,.  ...,::,,,,,....,,,,,,,        i. .;i:,</text>
+<text class="a" x="28" y="435.4" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs"> .,  .., ....  .....,,,,,,...          ,;. .,:;;</text>
+<text class="a" x="28" y="448.6" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs"> ,, ...,  ....                         :;...,,,:</text>
+<text class="a" x="28" y="461.8" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">..,  ..,  ..,....              ..      ::,..,,..</text>
+</g>
+<text x="380" y="138" fill="#8a8f98"><tspan fill="#c6ff3a">❯</tspan> neofetch</text>
+<text x="380" y="170" font-weight="700"><tspan fill="#c6ff3a">daniil</tspan><tspan fill="#edeef0">@</tspan><tspan fill="#c6ff3a">zhivilov</tspan></text>
+<text x="380" y="186" fill="#60656f">───────────────</text>
+<text x="380" y="210"><tspan fill="#c6ff3a" font-weight="700">Name</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="210" fill="#edeef0">Daniil Zhivilov</text>
+<text x="380" y="232"><tspan fill="#c6ff3a" font-weight="700">Role</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="232" fill="#edeef0">Full-Stack &amp; AI Developer</text>
+<text x="380" y="254"><tspan fill="#c6ff3a" font-weight="700">Company</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="254" fill="#edeef0">Co-founder &amp; Co-CEO @ FixyCRM</text>
+<text x="380" y="276"><tspan fill="#c6ff3a" font-weight="700">Location</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="276" fill="#edeef0">Pavlodar, KZ · 52.28°N 76.97°E</text>
+<text x="380" y="298"><tspan fill="#c6ff3a" font-weight="700">Stack</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="298" fill="#edeef0">TypeScript · React · Node.js · Python · Swift</text>
+<text x="380" y="320"><tspan fill="#c6ff3a" font-weight="700">AI</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="320" fill="#edeef0">Claude · Gemini · PyTorch · llama.cpp</text>
+<text x="380" y="342"><tspan fill="#c6ff3a" font-weight="700">Focus</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="342" fill="#edeef0">turning noisy signals into products</text>
+<text x="380" y="364"><tspan fill="#c6ff3a" font-weight="700">Status</tspan><tspan fill="#8a8f98">:</tspan></text>
+<text x="472" y="364" fill="#edeef0">open to products &amp; collabs</text>
+<rect x="380" y="386" width="24" height="14" rx="2" fill="#07080a" stroke="#1c1f24"/>
+<rect x="408" y="386" width="24" height="14" rx="2" fill="#1c1f24" stroke="#1c1f24"/>
+<rect x="436" y="386" width="24" height="14" rx="2" fill="#60656f" stroke="#1c1f24"/>
+<rect x="464" y="386" width="24" height="14" rx="2" fill="#8a8f98" stroke="#1c1f24"/>
+<rect x="492" y="386" width="24" height="14" rx="2" fill="#edeef0" stroke="#1c1f24"/>
+<rect x="520" y="386" width="24" height="14" rx="2" fill="#c6ff3a" stroke="#1c1f24"/>
 </svg>
