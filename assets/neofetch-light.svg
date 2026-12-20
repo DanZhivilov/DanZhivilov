@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Daniil Zhivilov — Full-Stack &amp; AI Developer, Pavlodar, KZ">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect x="0.5" y="0.5" width="899" height="359" rx="12" fill="#f6f7f4" stroke="#e2e5dc"/>
+<path d="M0.5 40V12.5A12 12 0 0 1 12.5 0.5H887.5A12 12 0 0 1 899.5 12.5V40Z" fill="#ffffff"/>
+<line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#e2e5dc"/>
+<circle cx="22" cy="20.5" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="20.5" r="6" fill="#febc2e"/>
+<circle cx="62" cy="20.5" r="6" fill="#28c840"/>
+<text x="450.0" y="25" text-anchor="middle" fill="#8a8f98" font-size="12">daniil@pavlodar: ~ — neofetch</text>
+<text x="32" y="74" fill="#4b5058"><tspan fill="#4d7c0f">❯</tspan> neofetch</text>
+<rect x="32" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="49" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="66" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="83" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="134" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="151" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="168" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="185" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="202" y="104" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="32" y="121" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="100" y="121" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="185" y="121" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="32" y="138" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="100" y="138" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="168" y="138" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="32" y="155" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="100" y="155" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="151" y="155" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="32" y="172" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="100" y="172" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="134" y="172" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="32" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="49" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="66" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="83" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="134" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="151" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="168" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="185" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<rect x="202" y="189" width="15" height="15" rx="2" fill="#4d7c0f"/>
+<text x="32" y="234" fill="#8a8f98" font-size="12">signal → product</text>
+<text x="270" y="104" font-weight="700"><tspan fill="#4d7c0f">daniil</tspan><tspan fill="#0e1013">@</tspan><tspan fill="#4d7c0f">zhivilov</tspan></text>
+<text x="270" y="120" fill="#8a8f98">───────────────</text>
+<text x="270" y="144" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Name</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="144" fill="#0e1013">Daniil Zhivilov</text>
+<text x="270" y="166" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Role</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="166" fill="#0e1013">Full-Stack &amp; AI Developer</text>
+<text x="270" y="188" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Company</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="188" fill="#0e1013">Co-founder &amp; Co-CEO @ FixyCRM</text>
+<text x="270" y="210" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Location</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="210" fill="#0e1013">Pavlodar, KZ · 52.28°N 76.97°E</text>
+<text x="270" y="232" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Stack</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="232" fill="#0e1013">TypeScript · React · Node.js · Python · Swift</text>
+<text x="270" y="254" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">AI</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="254" fill="#0e1013">Claude · Gemini · PyTorch · llama.cpp</text>
+<text x="270" y="276" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Focus</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="276" fill="#0e1013">turning noisy signals into products</text>
+<text x="270" y="298" xml:space="preserve"><tspan fill="#4d7c0f" font-weight="700">Status</tspan><tspan fill="#4b5058">: </tspan></text>
+<text x="362" y="298" fill="#0e1013">open to products &amp; collabs</text>
+<rect x="270" y="318" width="24" height="14" rx="2" fill="#f6f7f4" stroke="#e2e5dc"/>
+<rect x="298" y="318" width="24" height="14" rx="2" fill="#e2e5dc" stroke="#e2e5dc"/>
+<rect x="326" y="318" width="24" height="14" rx="2" fill="#8a8f98" stroke="#e2e5dc"/>
+<rect x="354" y="318" width="24" height="14" rx="2" fill="#4b5058" stroke="#e2e5dc"/>
+<rect x="382" y="318" width="24" height="14" rx="2" fill="#0e1013" stroke="#e2e5dc"/>
+<rect x="410" y="318" width="24" height="14" rx="2" fill="#4d7c0f" stroke="#e2e5dc"/>
+</svg>
